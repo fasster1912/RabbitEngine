@@ -26,6 +26,8 @@ cargo build --locked --release -p rabbit-editor -p rabbit-lab
 
 The character and test fixtures are included; no proprietary model is required. Explore the headless tools with `cargo run --locked --release -p rabbit-lab -- --help`, or run `cargo test --workspace --locked --release` to verify the build.
 
+To try the new generic surface-grab solver without any character asset or GPU, run `cargo run --locked --release -p rabbit-body --example surface_grab`. See [the solver contract](crates/rabbit-body/docs/surface-grab.md). This example is independent of the public editor; character-specific bindings are not included.
+
 ## What's here
 
 - [`rabbit-render`](crates/rabbit-render): physically based wgpu renderer, calibrated HDR lighting, material and visibility diagnostics.

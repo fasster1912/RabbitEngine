@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — local surface interaction
+
+- Add an original, bounded material-space surface-grab solver for animated indexed meshes: metric support, relaxation, UV seam continuity and guarded strain/triangle area. Optional per-vertex permission fields keep protected positions and normals unchanged.
+- Include synthetic regression tests and an executable synthetic example; no model-specific bindings, captures, assets, or editor integration are distributed with this change.
+
 ## Unreleased — articulated motion, materials and viewport
 
 - Generic articulated joint drive, pose-driven corrective channels and procedural barbell squat IK with independent body tests and a CC0 bar prop.

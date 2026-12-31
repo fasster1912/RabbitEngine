@@ -19,6 +19,7 @@ mod math;
 mod muscle;
 mod skin_correctives;
 mod surface;
+pub mod surface_grab;
 mod tissue;
 mod tissue_solver;
 pub use anatomy_profile::{
